@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Leaf, ShieldCheck, MapPin, Network, Tractor, FlaskConical, Factory, Smartphone, ArrowRight } from 'lucide-react';
+import { Leaf, ShieldCheck, MapPin, Network, Tractor, FlaskConical, Factory, Smartphone, ArrowRight, AlertTriangle } from 'lucide-react';
 import { ClayCard } from '@/components/ui/ClayCard';
 import { FloatingElement } from '@/components/FloatingElement';
 import { useRouter } from 'next/navigation';
@@ -186,9 +186,22 @@ export default function LandingPage() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4 text-forest-900">Secure Network Portal</h2>
-            <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+            <p className="text-lg text-slate-500 max-w-2xl mx-auto mb-8">
               Select your authorized node below to enter the live supply chain simulation.
             </p>
+
+            {/* Demo Warning Banner */}
+            <div className="bg-turmeric/10 border border-turmeric/30 rounded-2xl p-5 max-w-3xl mx-auto flex flex-col sm:flex-row items-center sm:items-start gap-4 text-left shadow-sm">
+              <div className="p-3 bg-white/50 rounded-full shrink-0 shadow-sm border border-turmeric/20">
+                <AlertTriangle className="w-6 h-6 text-turmeric" />
+              </div>
+              <div>
+                <h4 className="font-bold text-forest-900 mb-1 text-center sm:text-left">Demonstration Purposes Only</h4>
+                <p className="text-sm text-slate-600 leading-relaxed text-center sm:text-left">
+                  The interface showcased in these simulation portals is engineered to strictly demonstrate <strong>how our decentralized architecture operates</strong> beneath the surface. It does not reflect the final commercial user interface, which will be further refined.
+                </p>
+              </div>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
