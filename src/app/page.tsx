@@ -83,7 +83,7 @@ export default function LandingPage() {
 
           <div className="flex flex-col sm:flex-row gap-5 justify-center mt-8">
             <button
-              onClick={() => router.push('/simulation/consumer/HRV-001')}
+              onClick={() => router.push('/simulation/consumer')}
               className="px-8 py-4 bg-forest-900 text-white font-medium rounded-2xl hover:bg-forest-700 shadow-lg shadow-forest-900/20 hover:shadow-forest-900/30 hover:-translate-y-0.5 transition-all text-lg flex items-center justify-center gap-2 group"
             >
               Verify Product Batch
